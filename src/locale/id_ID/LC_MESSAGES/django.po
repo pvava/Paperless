@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: paperless-ngx\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-25 07:12+0000\n"
-"PO-Revision-Date: 2026-07-25 07:14\n"
+"PO-Revision-Date: 2026-07-27 13:12\n"
 "Last-Translator: \n"
 "Language-Team: Indonesian\n"
 "Language: id_ID\n"
@@ -590,11 +590,11 @@ msgstr ""
 
 #: documents/models.py:681
 msgid "Success"
-msgstr ""
+msgstr "Sukses"
 
 #: documents/models.py:682
 msgid "Failure"
-msgstr ""
+msgstr "Gagal"
 
 #: documents/models.py:683
 msgid "Revoked"
@@ -626,7 +626,7 @@ msgstr ""
 
 #: documents/models.py:692
 msgid "Empty Trash"
-msgstr ""
+msgstr "Kosongkan Sampah"
 
 #: documents/models.py:693
 msgid "Check Workflows"
