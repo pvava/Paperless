@@ -1,6 +1,6 @@
 import { Pipe, PipeTransform } from '@angular/core'
 import { MatchingModel } from '../data/matching-model'
-import { matchesSearchText } from '../utils/text-search'
+import { getSearchTerms, matchesSearchTerms } from '../utils/text-search'
 
 @Pipe({
   name: 'filter',
@@ -14,6 +14,7 @@ export class FilterPipe implements PipeTransform {
     if (!items) return []
     if (!searchText) return items
 
+    const searchTerms = getSearchTerms(searchText)
     return items.filter((item) => {
       const keys = key
         ? [key]
@@ -22,7 +23,7 @@ export class FilterPipe implements PipeTransform {
               typeof item[key] === 'string' || typeof item[key] === 'number'
           )
       return keys.some((key) => {
-        return matchesSearchText(item[key], searchText)
+        return matchesSearchTerms(item[key], searchTerms)
       })
     })
   }
